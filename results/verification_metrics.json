@@ -1,0 +1,137 @@
+{
+  "generated_utc": "2026-12-19T23:04:48Z",
+  "cases": [
+    {
+      "case_id": "morel_2008",
+      "doi": "10.1371/journal.pone.0002888",
+      "pmid": "18682804",
+      "source_figures": {
+        "g001": {
+          "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0002888.g001",
+          "sha256": "928fbb4838c7092713fb9ca993466061a6ea2a0b6eb034845ed45d52b456e308",
+          "shape": [
+            1908,
+            3487
+          ]
+        },
+        "g002": {
+          "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0002888.g002",
+          "sha256": "1cd584f29be8e2e1921130d8157349609b1eb2bc7ba501a0dc873fb39cf8daba",
+          "shape": [
+            1643,
+            2989
+          ]
+        }
+      },
+      "pair_A_fig1D_vs_fig2C_top_left": {
+        "fig1D_box": [
+          1973,
+          459,
+          2529,
+          878
+        ],
+        "fig2C_top_left_box": [
+          151,
+          882,
+          571,
+          1244
+        ],
+        "sift_ransac_inliers": 39,
+        "sift_ratio_matches": 46,
+        "affine_scale": 0.8618,
+        "warped_ncc_raw": 0.51,
+        "warped_ncc_blur_matched": 0.5798,
+        "scale_bar_fig1D_px": 130,
+        "scale_bar_fig1D_width_frac": 0.2338,
+        "scale_bar_fig2C_tl_px": 235,
+        "scale_bar_fig2C_tl_width_frac": 0.5595,
+        "scale_bar_relative_ratio": 2.393
+      },
+      "pair_B_fig1C_vs_fig2C_bottom_left": {
+        "fig1C_box": [
+          1102,
+          457,
+          1657,
+          876
+        ],
+        "fig2C_bottom_left_box": [
+          151,
+          1275,
+          571,
+          1637
+        ],
+        "best_scale": 0.85,
+        "blur_equalized_template_ncc": 0.9397
+      },
+      "proof_plate": "evidence/proof_1_morel_2008_breast_csc.png"
+    },
+    {
+      "case_id": "buc_2013",
+      "doi": "10.1371/journal.pone.0056964",
+      "pmid": "23457644",
+      "source_figures": {
+        "g001": {
+          "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0056964.g001",
+          "sha256": "193682ffeefd95981193c43d26a9e84403c111c3ce1c858941d7d555632e0ec8",
+          "shape": [
+            1326,
+            997
+          ]
+        }
+      },
+      "colibactin_extract_box": [
+        319,
+        560,
+        650,
+        806
+      ],
+      "cif_extract_box": [
+        319,
+        815,
+        648,
+        1061
+      ],
+      "sift_ransac_inliers": 1033,
+      "shift_dx_px": -4,
+      "shift_dy_px": 97,
+      "overlap_area_frac": 0.5984,
+      "interior_template_ncc": 0.98489,
+      "full_overlap_ncc": 0.94453,
+      "proof_plate": "evidence/proof_2_buc_2013_colon_cancer.png"
+    },
+    {
+      "case_id": "noyce_2011",
+      "doi": "10.1371/journal.ppat.1002240",
+      "pmid": "21901103",
+      "source_figures": {
+        "g005": {
+          "url": "https://journals.plos.org/plospathogens/article/figure/image?size=large&id=10.1371/journal.ppat.1002240.g005",
+          "sha256": "437a513ebe63a9524f7aebc825aae75e139396d337e50568ad5750dce0ee94b6",
+          "shape": [
+            2601,
+            2141
+          ]
+        }
+      },
+      "panel_72h_box": [
+        1130,
+        1110,
+        1483,
+        1377
+      ],
+      "panel_96h_box": [
+        1499,
+        1106,
+        1853,
+        1373
+      ],
+      "best_shift_px": [
+        -1,
+        0
+      ],
+      "aligned_ncc": 0.99223,
+      "aligned_mae_0_255": 3.601,
+      "proof_plate": "evidence/proof_3_noyce_2011_pvrl4_lung_cancer.png"
+    }
+  ]
+}
